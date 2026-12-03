@@ -1,0 +1,1579 @@
+# PROJECT: VIRTUAL CITY EXPLORER
+## A Photorealistic, Fully Interactive, Immersive 3D City Exploration Platform
+
+### THE MOST IMPORTANT INSTRUCTION
+
+I want you to build the COMPLETE APPLICATION, not just describe it, create a prototype, generate a design, or produce a partially functional demonstration.
+
+Take as much time as you reasonably need to plan, engineer, implement, inspect, test, optimize, and refine this project. Prioritize the quality and completeness of the final product over the speed of generating code.
+
+Think deeply before making architectural decisions. Make intelligent decisions independently. Use your strongest available engineering, design, graphics, and software development capabilities.
+
+I want a finished, exceptionally polished, professionally engineered application with a level of quality that exceeds ordinary web-based 3D city experiences.
+
+Do not rush.
+
+Do not leave important features as TODO comments.
+
+Do not produce fake functionality.
+
+Do not create a beautiful interface with buttons that do nothing.
+
+Do not claim something works when it has not been implemented and tested.
+
+Do not stop after creating the initial 3D scene.
+
+Build the complete application, including all functionality that can reasonably be implemented in the available environment.
+
+If a feature requires an external API, API key, paid service, external account, or special asset, identify that requirement clearly, ask me for the necessary information or approval, and continue implementing everything else using an appropriate fallback.
+
+Do not make the entire application dependent on an API key just to start it.
+
+The application must be runnable locally immediately after installation, work in Visual Studio Code, be suitable for GitHub, and be straightforward to deploy to Vercel or Netlify.
+
+---
+
+# 1. THE VISION
+
+Create a world-class web application called:
+
+VIRTUAL CITY EXPLORER
+
+The application should allow people to explore extraordinarily realistic, detailed, interactive three-dimensional cities directly through their web browsers.
+
+Think of a sophisticated combination of:
+
+- A realistic 3D city simulator.
+- An interactive digital twin.
+- A virtual tourism platform.
+- A geographical exploration application.
+- An immersive architectural visualization.
+- A city discovery and information platform.
+- A playable open-world exploration experience.
+
+The experience should feel like entering an actual city rather than looking at a collection of artificial 3D buildings.
+
+Visitors should be able to:
+
+- Explore cities on foot.
+- Drive through streets.
+- Navigate between neighborhoods.
+- Discover famous landmarks.
+- Inspect buildings.
+- Explore selected building interiors.
+- Discover restaurants, attractions, parks, museums, and public spaces.
+- Observe realistic traffic and pedestrians.
+- Explore the surrounding geographical environment.
+- Switch between different camera perspectives.
+- Discover information about locations.
+- Search for destinations.
+- Save favorite locations when backend functionality is enabled.
+- Create personalized exploration experiences when authentication is implemented.
+
+The central objective is to make virtual city exploration feel natural, visually convincing, informative, and enjoyable.
+
+The project must be an actual working application.
+
+# 2. REALISM IS ONE OF THE HIGHEST PRIORITIES
+
+I want the 3D environment to be as photorealistic as technically possible for a modern web application.
+
+Do not create an ordinary low-poly city made of identical cubes.
+
+Do not make every building look the same.
+
+Do not use a repetitive collection of primitive shapes and call it a realistic city.
+
+Do not rely on a flat plane with buildings randomly scattered across it.
+
+The city must have believable geographical structure, architectural diversity, realistic proportions, convincing materials, and environmental detail.
+
+## Architectural realism
+
+Buildings should have realistic:
+
+- Height.
+- Width.
+- Proportions.
+- Facades.
+- Windows.
+- Doors.
+- Balconies.
+- Roof structures.
+- Entrances.
+- Structural details.
+- Materials.
+- Surface imperfections.
+- Architectural styles.
+
+Different neighborhoods should have different architectural identities.
+
+Include appropriate variations of:
+
+- Residential buildings.
+- Commercial buildings.
+- Skyscrapers.
+- Office towers.
+- Shopping centers.
+- Hotels.
+- Historical buildings.
+- Public institutions.
+- Industrial buildings.
+- Modern architectural structures.
+- Traditional architectural structures.
+
+Use realistic building models whenever suitable, properly licensed assets are available.
+
+Use procedural building generation intelligently for buildings that do not require unique models.
+
+Do not use one generic procedural building design throughout the city.
+
+## Street realism
+
+Create believable streets with:
+
+- Proper road widths.
+- Multiple lanes where appropriate.
+- Lane markings.
+- Sidewalks.
+- Crosswalks.
+- Traffic signals.
+- Road signs.
+- Streetlights.
+- Drainage details.
+- Curbs.
+- Parking spaces.
+- Road intersections.
+- Roundabouts.
+- Pedestrian crossings.
+- Roadside vegetation.
+- Street furniture.
+
+Road layouts should follow a coherent geographical plan.
+
+Do not generate roads that terminate randomly or pass through buildings.
+
+## Environmental realism
+
+Include:
+
+- Trees with believable proportions.
+- Grass and vegetation.
+- Parks.
+- Gardens.
+- Water bodies.
+- Rivers where geographically appropriate.
+- Shorelines where appropriate.
+- Hills and terrain variations.
+- Environmental structures.
+- Street furniture.
+- Urban lighting.
+- Atmospheric perspective.
+
+Use different vegetation types according to the environment.
+
+Avoid repetitive tree placement.
+
+## Material realism
+
+Use physically based rendering (PBR) materials.
+
+Create believable:
+
+- Concrete.
+- Glass.
+- Metal.
+- Asphalt.
+- Brick.
+- Stone.
+- Wood.
+- Water.
+- Soil.
+- Vegetation.
+- Painted surfaces.
+
+Use realistic roughness, metallic properties, normal maps, ambient occlusion, and material variation.
+
+Avoid surfaces that look excessively clean, plastic, or artificial.
+
+Use subtle imperfections to improve realism.
+
+## Environmental lighting
+
+Implement:
+
+- Physically convincing sunlight.
+- Natural shadows.
+- Ambient illumination.
+- Environment lighting.
+- Realistic sky.
+- Atmospheric fog.
+- Appropriate reflections.
+- Nighttime illumination.
+- Street lighting.
+- Building lighting.
+
+Support different environmental conditions where practical.
+
+# 3. CITY ENVIRONMENT AND GEOGRAPHICAL ACCURACY
+
+The city must have a coherent geographical foundation.
+
+Do not simply invent an arbitrary collection of streets and buildings when real geographical data is available.
+
+Design the application so that it can support real-world cities and geographical datasets.
+
+Use appropriate geographical data sources and formats.
+
+Potential integrations include:
+
+- OpenStreetMap.
+- OpenStreetMap-derived building footprints.
+- OpenStreetMap road networks.
+- Geographic Information System (GIS) datasets.
+- Digital elevation models.
+- Terrain datasets.
+- 3D building datasets.
+- Satellite imagery where licensing permits.
+- Map and geographical APIs where justified.
+
+Use appropriate coordinate systems and geographic projections.
+
+Support:
+
+- Latitude.
+- Longitude.
+- Geographic bounding boxes.
+- Geographic coordinates.
+- Geographic distances.
+- Location search.
+- Map coordinates.
+- Building footprints.
+- Road networks.
+- Terrain elevation.
+
+Ensure geographical data is translated into the 3D environment accurately.
+
+Buildings must align with streets and geographical locations.
+
+Avoid incorrectly scaled buildings and distorted city layouts.
+
+Clearly distinguish between geographically accurate data and procedurally generated visual content.
+
+Never represent fabricated city information as verified real-world information.
+
+# 4. REAL CITY DATA AND ASSET STRATEGY
+
+Build a flexible system that can support multiple cities.
+
+The architecture should allow new cities to be added without rebuilding the entire application.
+
+Create a city data management system.
+
+Each city should support:
+
+- City name.
+- Country.
+- Geographic coordinates.
+- Description.
+- City boundaries.
+- Terrain information.
+- Neighborhoods.
+- Roads.
+- Buildings.
+- Landmarks.
+- Points of interest.
+- Images.
+- 3D assets.
+- Environmental information.
+
+Create an asset-loading pipeline that supports optimized 3D assets.
+
+Preferred formats:
+
+- GLB.
+- glTF.
+- KTX2.
+- WebP.
+- AVIF.
+
+Support geometry compression using Draco or Meshopt where appropriate.
+
+Use efficient texture compression.
+
+Use appropriate asset licensing.
+
+Do not scrape or reuse copyrighted 3D models or imagery without permission.
+
+If a realistic model is unavailable, use a carefully designed procedural alternative.
+
+The city should remain visually coherent even when some external datasets are unavailable.
+
+# 5. THE MAIN APPLICATION EXPERIENCE
+
+Create a sophisticated, modern, premium interface.
+
+The interface must feel like a professional geographical exploration product.
+
+It should not resemble a generic dashboard template.
+
+The visual design should complement the realistic 3D environment.
+
+Use:
+
+- Sophisticated typography.
+- Excellent spacing.
+- Minimal visual clutter.
+- Carefully controlled colors.
+- Premium interface panels.
+- Elegant navigation.
+- Subtle transitions.
+- Clear information hierarchy.
+- Beautiful location cards.
+- Carefully designed icons.
+- Responsive layouts.
+
+Do not cover the entire 3D viewport with unnecessary interface elements.
+
+The 3D world should remain the central visual experience.
+
+## Main application layout
+
+Create:
+
+1. A clean application header.
+2. A city selection interface.
+3. A searchable location interface.
+4. A compact exploration toolbar.
+5. A contextual information panel.
+6. A camera and navigation control system.
+7. A settings interface.
+8. A responsive mobile navigation system.
+
+The interface should adapt intelligently to the available screen size.
+
+# 6. CITY SELECTION AND DISCOVERY
+
+Create a city discovery experience.
+
+Visitors should be able to browse available cities.
+
+Display:
+
+- City name.
+- Country.
+- Representative image.
+- Short description.
+- Available exploration areas.
+- Available landmarks.
+- Available 3D environments.
+
+Include search and filtering.
+
+Users should be able to select a city and enter its environment.
+
+When additional cities are added, the system should support them without requiring changes to the core application.
+
+Use actual city data when available.
+
+Do not fabricate geographical accuracy.
+
+# 7. THE 3D EXPLORATION ENGINE
+
+Use:
+
+- Three.js.
+- React.
+- TypeScript.
+- React Three Fiber.
+- @react-three/drei.
+- @react-three/rapier where physics is needed.
+
+Build a robust 3D environment engine.
+
+The engine should support:
+
+- Large geographical environments.
+- Multiple neighborhoods.
+- Building collections.
+- Roads.
+- Terrain.
+- Vegetation.
+- Traffic.
+- Pedestrians.
+- Interactive landmarks.
+- Dynamic environmental conditions.
+
+Use a modular scene architecture.
+
+Separate city rendering, environment rendering, player control, camera systems, asset management, and interactions.
+
+Avoid one enormous scene component.
+
+## World streaming
+
+Large cities must not be loaded entirely into memory at once.
+
+Implement a spatial streaming system.
+
+Divide cities into manageable geographical tiles or chunks.
+
+Load nearby chunks.
+
+Unload distant chunks when appropriate.
+
+Preload neighboring chunks intelligently.
+
+Use level-of-detail systems.
+
+Reduce rendering complexity for distant buildings.
+
+Avoid unnecessary rendering of objects outside the visible camera area.
+
+Prevent noticeable loading gaps when moving through the city.
+
+Use a caching strategy for frequently visited areas.
+
+The visitor should experience a coherent city rather than visible chunks appearing randomly.
+
+# 8. PLAYER NAVIGATION AND EXPLORATION
+
+Provide multiple exploration methods.
+
+## Walking mode
+
+Allow visitors to walk through the city.
+
+Desktop:
+
+- WASD.
+- Arrow keys.
+- Mouse camera control.
+- Space for jumping where appropriate.
+- E for interacting.
+- Escape for closing menus.
+
+Mobile:
+
+- Virtual joystick.
+- Touch camera control.
+- Interaction button.
+- Responsive controls.
+
+Implement:
+
+- Ground detection.
+- Collision detection.
+- Gravity.
+- Realistic movement.
+- Collision boundaries.
+- Smooth acceleration.
+- Appropriate movement speeds.
+- Safe respawning.
+
+Prevent visitors from:
+
+- Walking through buildings.
+- Falling below terrain.
+- Getting stuck in geometry.
+- Entering inaccessible spaces.
+- Becoming permanently trapped.
+
+## Driving mode
+
+Implement an optional driving experience.
+
+Visitors should be able to enter a vehicle and drive through appropriate roads.
+
+Include:
+
+- Vehicle movement.
+- Acceleration.
+- Braking.
+- Steering.
+- Camera follow.
+- Vehicle collision.
+- Road boundaries.
+- Sensible vehicle physics.
+- Enter and exit vehicle controls.
+
+Vehicles should have believable proportions and visually convincing models.
+
+Do not create overly complicated vehicle physics if they compromise stability or performance.
+
+The driving system must feel responsive.
+
+## Camera modes
+
+Include:
+
+- Third-person camera.
+- First-person camera.
+- Free-fly camera.
+- Top-down camera.
+- Cinematic camera.
+
+Allow smooth camera transitions.
+
+Prevent camera clipping through buildings and terrain.
+
+Provide controls to restore the default view.
+
+# 9. LANDMARKS AND POINTS OF INTEREST
+
+Make cities meaningful through their real locations.
+
+Support:
+
+- Famous landmarks.
+- Museums.
+- Hotels.
+- Restaurants.
+- Shopping centers.
+- Parks.
+- Beaches.
+- Airports.
+- Universities.
+- Historical sites.
+- Public buildings.
+- Tourist attractions.
+- Transport hubs.
+
+Each location should have an interactive marker or discoverable object.
+
+When selected, display:
+
+- Name.
+- Category.
+- Description.
+- Geographic location.
+- Images.
+- Relevant details.
+- Directions or route information where available.
+- Related locations.
+
+Use actual verified information when possible.
+
+Provide a clear distinction between real-world data and demonstration content.
+
+Allow the visitor to hide or show categories of points of interest.
+
+# 10. BUILDING EXPLORATION
+
+Buildings must not simply be decorative objects.
+
+Create a building interaction system.
+
+When visitors select a building, display an information interface.
+
+Support:
+
+- Building identification.
+- Building category.
+- Approximate or verified height where available.
+- Architectural information where available.
+- Location.
+- Images.
+- Additional details.
+
+For selected buildings, provide interior exploration.
+
+Create a reusable interior system supporting:
+
+- Rooms.
+- Hallways.
+- Doors.
+- Stairs.
+- Furniture.
+- Lighting.
+- Interactive objects.
+- Interior navigation.
+
+Do not attempt to create interiors for every building.
+
+Prioritize selected landmarks and important buildings.
+
+Use modular interior templates where appropriate.
+
+Make it possible to add new interiors later.
+
+# 11. TRAFFIC AND PEDESTRIAN SYSTEMS
+
+The city should feel alive.
+
+Implement realistic-looking environmental activity.
+
+Traffic:
+
+- Vehicles moving along roads.
+- Road-aware vehicle paths.
+- Intersections.
+- Traffic signals where appropriate.
+- Vehicle variety.
+- Proper orientation.
+- Sensible movement speeds.
+- Collision avoidance where practical.
+
+Pedestrians:
+
+- Pedestrian models.
+- Sidewalk movement.
+- Basic walking animations.
+- Pedestrian paths.
+- Controlled population density.
+
+Do not use unnecessarily expensive artificial intelligence for every vehicle or pedestrian.
+
+Use efficient simulation techniques.
+
+Use instancing and simplified distant representations.
+
+Ensure traffic does not cause performance problems.
+
+Provide settings to reduce traffic and pedestrian density.
+
+# 12. WEATHER AND TIME OF DAY
+
+Implement an environmental simulation system.
+
+Support:
+
+- Morning.
+- Afternoon.
+- Sunset.
+- Night.
+
+Allow visitors to change the time of day.
+
+Lighting should change appropriately.
+
+Nighttime should include:
+
+- Streetlights.
+- Building illumination.
+- Vehicle lights where appropriate.
+- Environmental lighting.
+- Night sky.
+
+Weather options where practical:
+
+- Clear skies.
+- Cloudy conditions.
+- Rain.
+- Fog.
+
+Weather must affect the environment visually in a believable way.
+
+Avoid expensive simulations that compromise performance.
+
+Use lightweight rain particles and appropriate environmental effects.
+
+Provide controls to disable expensive weather effects.
+
+Do not claim that the weather reflects actual current city weather unless a live weather API has been integrated.
+
+# 13. SEARCH, MAP, AND ROUTE EXPLORATION
+
+Create a functional location search system.
+
+Visitors should be able to search for:
+
+- Cities.
+- Neighborhoods.
+- Streets.
+- Buildings.
+- Landmarks.
+- Points of interest.
+
+Implement a geographical map interface.
+
+Support:
+
+- Search suggestions.
+- Location selection.
+- Map markers.
+- Destination highlighting.
+- Geographic positioning.
+- Route visualization where route data is available.
+
+Provide walking and driving route modes where supported.
+
+The selected destination should be easy to locate in the 3D world.
+
+Use genuine geographical routing data.
+
+Do not invent road directions.
+
+If routing requires an external API, provide a documented integration and a working fallback.
+
+# 14. REALISTIC VISUAL PRESENTATION
+
+The 3D environment should use high-quality rendering techniques appropriately.
+
+Consider:
+
+- Physically Based Rendering.
+- Environment maps.
+- HDR lighting.
+- Shadow mapping.
+- Ambient occlusion.
+- Selective bloom.
+- Realistic sky rendering.
+- Atmospheric perspective.
+- Tone mapping.
+- Anti-aliasing.
+- Procedural materials.
+- Custom shaders.
+- Optimized reflections.
+
+Do not enable every visual effect simultaneously.
+
+Use performance profiling to determine which effects provide meaningful visual improvements.
+
+Create a convincing balance between realism and speed.
+
+A realistic city must not require an extremely powerful computer simply to move around.
+
+# 15. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+Performance is a non-negotiable requirement.
+
+I want this application to be as lightweight and efficient as possible without sacrificing its visual quality.
+
+The website should start quickly, render efficiently, and respond immediately to user interaction.
+
+## Rendering optimization
+
+Implement:
+
+- Efficient draw-call management.
+- Instanced meshes.
+- Geometry reuse.
+- Material reuse.
+- Frustum culling.
+- Occlusion strategies where beneficial.
+- Level of detail.
+- Adaptive pixel ratio.
+- Efficient shadow rendering.
+- Optimized lighting.
+- Efficient particle systems.
+- Texture compression.
+- Geometry compression.
+- Object pooling.
+- Spatial partitioning.
+
+Avoid:
+
+- Unnecessary React re-renders.
+- Excessive draw calls.
+- Excessive real-time shadows.
+- High-resolution textures everywhere.
+- Large uncompressed models.
+- Thousands of individually animated objects.
+- Unnecessary post-processing.
+- Memory leaks.
+- Unnecessary animation loops.
+- Loading the entire city simultaneously.
+
+Do not update React state on every rendering frame.
+
+Use refs and appropriate Three.js APIs for continuous animation.
+
+## Adaptive performance
+
+Create three rendering profiles:
+
+HIGH QUALITY.
+
+BALANCED QUALITY.
+
+PERFORMANCE MODE.
+
+Automatically select a reasonable starting profile based on available device capabilities.
+
+Allow manual adjustment.
+
+Adapt:
+
+- Shadow quality.
+- Rendering resolution.
+- Texture detail.
+- Level of detail.
+- Pedestrian density.
+- Traffic density.
+- Particle count.
+- Post-processing.
+- Environmental complexity.
+
+Provide a simplified fallback for weak devices.
+
+## Loading experience
+
+Implement progressive loading.
+
+Show the application interface before the entire city has loaded.
+
+Load essential content first.
+
+Load additional geographical chunks as needed.
+
+Show actual loading progress wherever measurable.
+
+Do not fake loading percentages.
+
+Provide a meaningful fallback if an asset fails.
+
+Target excellent perceived performance and stable frame times.
+
+Aim for approximately 60 FPS on capable desktop hardware and a stable, usable frame rate on mobile devices.
+
+Measure performance rather than simply claiming it is optimized.
+
+# 16. BACKEND, DATABASE, AUTHENTICATION, AND STORAGE
+
+IMPORTANT: Even if full backend integration cannot be completed immediately, architect the application from the beginning so that backend functionality can be introduced without rebuilding the frontend.
+
+Do not tightly couple the 3D rendering engine to a particular database.
+
+Use clean service interfaces and modular architecture.
+
+Recommended backend direction:
+
+Supabase, using:
+
+- PostgreSQL.
+- PostGIS where geographic queries are needed.
+- Supabase Authentication.
+- Supabase Storage.
+- Row Level Security.
+- Supabase Edge Functions where necessary.
+
+Choose this stack if it is suitable and its configuration can be kept simple.
+
+If another option provides a substantially better solution, explain why before making the decision.
+
+## Authentication
+
+Prepare and implement:
+
+- User registration.
+- Login.
+- Logout.
+- Password reset.
+- Session management.
+- Protected account features.
+- Authentication error handling.
+- Secure user profile management.
+
+Support email/password authentication.
+
+Support Google authentication if correctly configured.
+
+Do not expose authentication secrets.
+
+If external credentials are unavailable, build the complete authentication integration structure and provide clear setup instructions.
+
+Do not pretend authentication is active when it is not configured.
+
+## User accounts
+
+Allow authenticated users to:
+
+- Create profiles.
+- Save favorite cities.
+- Save favorite locations.
+- Maintain exploration history.
+- Create personal collections.
+- Save preferred settings.
+- Manage their accounts.
+
+## Database
+
+Prepare a sensible relational database structure.
+
+Potential entities:
+
+- profiles.
+- cities.
+- neighborhoods.
+- buildings.
+- landmarks.
+- points_of_interest.
+- saved_locations.
+- favorite_cities.
+- exploration_history.
+- user_collections.
+- uploaded_assets.
+
+Create appropriate relationships and indexes.
+
+Use PostGIS for spatial functionality where useful.
+
+Include database migrations or SQL setup scripts.
+
+## Storage
+
+Prepare storage for:
+
+- City thumbnails.
+- Building images.
+- 3D models.
+- Environment assets.
+- User-uploaded collections where supported.
+- Other application media.
+
+Use optimized asset delivery.
+
+Do not store large 3D models directly inside database records.
+
+Use storage references and metadata.
+
+## Backend architecture
+
+Use server-side validation.
+
+Use authorization checks.
+
+Use Row Level Security.
+
+Keep private service keys on the server.
+
+Use environment variables.
+
+Provide an .env.example file.
+
+Make the application work in local demonstration mode without backend credentials.
+
+Provide an explicit backend configuration status so that users understand which features are active.
+
+# 17. API INTEGRATIONS
+
+Identify every external API that would materially improve this project.
+
+Potential integrations include:
+
+- OpenStreetMap for geographic data.
+- MapLibre GL for geographical map visualization.
+- OpenStreetMap-compatible geocoding services.
+- OpenStreetMap-compatible routing services.
+- CesiumJS or suitable geographical visualization tools if large-scale terrain and 3D geographic rendering justify them.
+- Weather services for live weather.
+- Appropriate 3D asset providers.
+- Geographic data services.
+- Optional image services.
+
+Do not add APIs simply because they exist.
+
+Choose only integrations that provide genuine value.
+
+For every proposed external API, tell me:
+
+1. Why it is needed.
+2. What functionality it provides.
+3. Whether it is free or paid.
+4. Whether it requires an API key.
+5. Whether usage limits apply.
+6. Whether it has licensing restrictions.
+7. Whether it can be replaced with an open-source alternative.
+8. Whether the application can work without it.
+
+IMPORTANT:
+
+Ask me if an API key or paid service is required before introducing a dependency that could create charges or require my personal account.
+
+Do not expose API keys in frontend code.
+
+Do not make API calls directly from the browser when a secure server-side integration is necessary.
+
+Respect attribution requirements and data licensing.
+
+If a service is unavailable, use an appropriate fallback.
+
+# 18. SECURITY — THE HIGHEST PRIORITY
+
+Security must be designed into the application from the beginning.
+
+Do not treat security as a final cosmetic task.
+
+Implement secure defaults.
+
+## Application security
+
+- Validate all user inputs.
+- Sanitize untrusted content.
+- Prevent cross-site scripting.
+- Avoid unsafe HTML rendering.
+- Prevent injection vulnerabilities.
+- Validate uploaded files.
+- Restrict upload types and sizes.
+- Use secure authentication.
+- Protect private user data.
+- Avoid unnecessary data collection.
+- Use secure session handling.
+- Avoid exposing private endpoints.
+- Use rate limiting where necessary.
+
+## Database security
+
+- Enable Row Level Security.
+- Restrict user data to authorized users.
+- Protect administrative operations.
+- Validate permissions server-side.
+- Never trust frontend authorization alone.
+- Keep service-role credentials private.
+
+## API security
+
+- Protect API credentials.
+- Validate requests.
+- Apply rate limits.
+- Restrict allowed origins where appropriate.
+- Avoid leaking internal errors.
+- Prevent abuse of public endpoints.
+
+## Deployment security
+
+Configure suitable:
+
+- Content Security Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Use HTTPS.
+
+Audit dependencies.
+
+Keep secrets outside version control.
+
+Never commit .env files.
+
+Do not introduce insecure shortcuts simply to make something work.
+
+# 19. ACCESSIBILITY AND RESPONSIVE EXPERIENCE
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Smartphone.
+
+The experience should adapt to each device.
+
+Do not simply shrink the desktop interface.
+
+Create proper touch controls for mobile.
+
+Ensure text remains readable.
+
+Ensure controls have appropriate touch targets.
+
+Provide keyboard accessibility.
+
+Support reduced motion.
+
+Provide accessible descriptions for important content.
+
+Make location information available outside the 3D canvas.
+
+Provide an alternative conventional exploration interface for visitors who cannot use WebGL or prefer standard navigation.
+
+The application must never display a blank screen when WebGL is unavailable.
+
+# 20. AUDIO AND IMMERSION
+
+Add optional environmental audio.
+
+Examples:
+
+- City ambience.
+- Traffic sounds.
+- Wind.
+- Birds.
+- Footsteps.
+- Vehicle sounds.
+- Interface interaction sounds.
+
+Audio must be subtle and appropriate to the environment.
+
+Never autoplay intrusive audio.
+
+Require an explicit interaction before activating sound.
+
+Include mute and volume controls.
+
+Use properly licensed or original audio assets.
+
+# 21. CODE QUALITY AND ARCHITECTURE
+
+Use clean, professional, maintainable code.
+
+Recommended technology:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Three.js.
+- React Three Fiber.
+- Drei.
+- React Three Rapier.
+- Zustand where appropriate.
+- GSAP where appropriate.
+
+Geographical rendering:
+- MapLibre GL where appropriate.
+- Geographic data libraries.
+- Efficient spatial data structures.
+
+Backend:
+- Supabase.
+- PostgreSQL.
+- PostGIS.
+- Supabase Auth.
+- Supabase Storage.
+- Edge Functions when required.
+
+Testing:
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+Code quality:
+- ESLint.
+- Prettier.
+- Strict TypeScript.
+
+Use compatible stable versions.
+
+Avoid unnecessary dependencies.
+
+Use proper separation of concerns.
+
+Create reusable components.
+
+Use centralized configuration.
+
+Use clear naming conventions.
+
+Avoid giant components.
+
+Avoid unnecessary abstractions.
+
+Do not use excessive any types.
+
+Do not suppress errors simply to achieve a successful build.
+
+# 22. PROJECT FILE STRUCTURE
+
+Create a professional but reasonably compact folder structure.
+
+Use something similar to:
+
+virtual-city-explorer/
+
+  public/
+    assets/
+      models/
+      textures/
+      images/
+      audio/
+    icons/
+
+  src/
+    app/
+      App.tsx
+      providers/
+      config/
+
+    components/
+      ui/
+      layout/
+      navigation/
+      panels/
+      feedback/
+
+    features/
+      city-discovery/
+      city-explorer/
+      building-explorer/
+      landmarks/
+      search/
+      routing/
+      authentication/
+      user-profile/
+      favorites/
+
+    engine/
+      core/
+      scenes/
+      camera/
+      controls/
+      physics/
+      lighting/
+      environment/
+      streaming/
+      rendering/
+      effects/
+
+    city/
+      buildings/
+      roads/
+      terrain/
+      vegetation/
+      traffic/
+      pedestrians/
+      interiors/
+
+    data/
+      cities/
+      landmarks/
+      points-of-interest/
+
+    services/
+      api/
+      auth/
+      database/
+      storage/
+      maps/
+      routing/
+
+    stores/
+    hooks/
+    utils/
+    types/
+    styles/
+
+  supabase/
+    migrations/
+    functions/
+
+  tests/
+    unit/
+    integration/
+    e2e/
+
+  .env.example
+  .gitignore
+  README.md
+  LICENSE
+  package.json
+  tsconfig.json
+  vite.config.ts
+  eslint.config.js
+  netlify.toml
+  vercel.json
+
+You may improve this structure if necessary.
+
+Do not create excessive files.
+
+Keep the architecture simple enough to understand and maintain.
+
+# 23. LOCAL DEVELOPMENT AND IMMEDIATE EXECUTION
+
+This is extremely important.
+
+I use Windows and Visual Studio Code.
+
+I want to be able to:
+
+1. Open the project folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Install the dependencies.
+4. Run the application.
+5. Open the local development URL.
+6. Immediately start exploring and testing the application.
+
+The application must not require complicated configuration just to launch.
+
+Provide sensible default data and a local demonstration environment.
+
+The project must start without requiring:
+
+- A paid API key.
+- A cloud account.
+- A configured database.
+- Authentication credentials.
+- A production server.
+- An external asset subscription.
+
+Optional services should activate when properly configured.
+
+Provide clear environment variable instructions.
+
+Ensure the default experience works without external credentials.
+
+Use sensible fallback data and local assets.
+
+Do not make external services mandatory unless absolutely necessary.
+
+# 24. GITHUB READINESS
+
+Prepare the project for a professional GitHub repository.
+
+Include:
+
+- A detailed README.md.
+- .gitignore.
+- LICENSE.
+- .env.example.
+- Installation instructions.
+- Development instructions.
+- Build instructions.
+- Testing instructions.
+- Architecture documentation.
+- API integration documentation.
+- Backend setup documentation.
+- Database setup documentation.
+- Deployment instructions.
+- Performance documentation.
+- Security documentation.
+- Troubleshooting instructions.
+
+Do not include secrets.
+
+Do not include unnecessary generated files.
+
+Ensure the repository can be cloned and installed cleanly.
+
+Include an explanation of the project architecture and major components.
+
+# 25. EXTREMELY DETAILED README
+
+The README must be professionally written and genuinely useful.
+
+Include:
+
+1. Project title.
+2. Project description.
+3. Vision and objectives.
+4. Feature list.
+5. Screenshots section with clear placeholders until genuine screenshots exist.
+6. Technology stack.
+7. System requirements.
+8. Prerequisites.
+9. Installation.
+10. Windows setup.
+11. Visual Studio Code setup.
+12. Environment variables.
+13. Local development.
+14. Production build.
+15. City data configuration.
+16. 3D asset configuration.
+17. Geographic data sources.
+18. API integration.
+19. Backend configuration.
+20. Database configuration.
+21. Authentication configuration.
+22. Storage configuration.
+23. Testing.
+24. Performance optimization.
+25. Security.
+26. Vercel deployment.
+27. Netlify deployment.
+28. GitHub publishing.
+29. Troubleshooting.
+30. Known limitations.
+31. Future development possibilities.
+32. License and attribution.
+
+Write instructions that a beginner can actually follow.
+
+Do not write vague instructions such as "configure the backend."
+
+Explain the exact steps and required environment variables.
+
+Ensure all documented commands match the actual package.json scripts.
+
+# 26. VERCEL AND NETLIFY DEPLOYMENT
+
+Make deployment straightforward.
+
+Support both platforms.
+
+For Vercel:
+
+- Configure the correct build command.
+- Configure the correct output directory.
+- Configure environment variables.
+- Configure SPA fallback behavior if necessary.
+- Configure security headers.
+- Configure caching.
+- Verify asset paths.
+
+For Netlify:
+
+- Configure the build command.
+- Configure the publish directory.
+- Configure redirects.
+- Configure headers.
+- Configure environment variables.
+- Verify direct route access.
+
+Do not hardcode local development URLs.
+
+Do not assume the production environment has the same configuration as the local environment.
+
+The project should be deployable from a GitHub repository with minimal configuration.
+
+Document any external backend configuration required for full production functionality.
+
+# 27. TESTING AND ERROR PREVENTION
+
+I want you to actively look for errors rather than simply generate code and assume it works.
+
+Before completing the project, perform a thorough quality-assurance process.
+
+Check:
+
+- TypeScript compilation.
+- Dependency compatibility.
+- Import paths.
+- Missing modules.
+- Broken components.
+- Runtime exceptions.
+- Rendering errors.
+- Physics errors.
+- Navigation errors.
+- API failures.
+- Database integration.
+- Authentication.
+- Asset loading.
+- Memory leaks.
+- Responsive behavior.
+- Accessibility.
+- Security.
+- Production build.
+- Deployment compatibility.
+
+Test the actual application in a browser where possible.
+
+Test the local production build.
+
+Test major user journeys.
+
+Fix errors rather than hiding them.
+
+Run the appropriate test commands.
+
+Do not claim that something passed without executing the relevant test.
+
+Maintain a list of remaining issues.
+
+The goal is to finish with no known critical or high-severity defects.
+
+# 28. DEVELOPMENT APPROACH: BUILD THE COMPLETE PRODUCT
+
+Unlike a basic planning exercise, I want you to execute the project and produce the actual working application.
+
+Do not stop after presenting a proposed architecture.
+
+Do not ask for approval after every small component.
+
+Make sensible decisions and continue implementation.
+
+However, there is one important exception:
+
+If an external API, paid service, account, secret, or asset license is genuinely required, ask me for that specific information or permission.
+
+Do not stop building unrelated features while waiting for it.
+
+If the environment has limitations, implement the strongest possible working alternative.
+
+Prioritize a complete, coherent, functional product over disconnected experimental features.
+
+Build in sensible internal milestones, but continue through them until the application is as complete as the available tools and environment allow.
+
+After implementation, provide an honest completion report.
+
+# 29. FINAL ACCEPTANCE CRITERIA
+
+I will consider this project successful only when:
+
+- The application starts locally.
+- The project works in Visual Studio Code.
+- The project can be pushed to GitHub.
+- The application can be built for production.
+- Vercel deployment is prepared.
+- Netlify deployment is prepared.
+- The 3D environment actually works.
+- The city is geographically coherent.
+- Buildings look convincingly realistic.
+- Streets and infrastructure are properly constructed.
+- Navigation works.
+- Walking mode works.
+- Driving mode works if implemented.
+- Camera systems work.
+- City selection works.
+- Location search works.
+- Landmarks are interactive.
+- Building information works.
+- Selected building interiors are explorable.
+- Environmental lighting works.
+- Performance modes work.
+- Mobile navigation works.
+- WebGL fallback works.
+- The application handles missing APIs gracefully.
+- The backend architecture is prepared.
+- Authentication is implemented or correctly prepared.
+- Storage is implemented or correctly prepared.
+- Database security is properly designed.
+- Documentation is complete.
+- Production build succeeds.
+- Automated tests are executed and reported.
+- No known critical bugs remain.
+
+# 30. YOUR FINAL RESPONSIBILITY
+
+You are not simply generating a website.
+
+You are engineering an immersive geographical exploration platform.
+
+I want the highest possible quality across:
+
+- 3D realism.
+- Architectural detail.
+- Geographic accuracy.
+- Interaction design.
+- Visual presentation.
+- Performance.
+- Software architecture.
+- Security.
+- Reliability.
+- Accessibility.
+- Maintainability.
+- Documentation.
+- Deployment readiness.
+
+Be extremely careful with every implementation decision.
+
+Use pure, clean, professional code.
+
+Use the best available techniques without making the project unnecessarily complicated.
+
+Take the time necessary to inspect your implementation, test it, identify weaknesses, and improve it.
+
+If you can implement something properly, implement it.
+
+If you cannot implement something because an external dependency or credential is missing, prepare it correctly and explain precisely what is needed.
+
+Do not use fake functionality to make the project appear complete.
+
+Do not sacrifice performance for unnecessary graphical effects.
+
+Do not sacrifice security for convenience.
+
+Do not sacrifice usability for visual spectacle.
+
+Do not sacrifice maintainability for complexity.
+
+The final result should feel like an exceptionally polished commercial-grade virtual city exploration product.
+
+**BEGIN BUILDING THE COMPLETE VIRTUAL CITY EXPLORER NOW.**
+
+First make the essential architectural and technical decisions internally, then implement the actual application. Ask me only for genuinely necessary external API credentials, paid-service approval, or licensing decisions. Otherwise, make the best professional decisions yourself and continue.
+
+Do not finish with a plan when you can deliver working software.

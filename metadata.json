@@ -1,0 +1,6 @@
+{
+  "name": "Virtual City Explorer",
+  "description": "Photorealistic, geographically grounded 3D virtual city exploration platform with walking, driving, interiors, live traffic, MapLibre GIS navigation, and Supabase backend architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
